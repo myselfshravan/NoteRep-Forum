@@ -1,5 +1,4 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
-/*eslint linebreak-style: ["error", "windows"]*/
 import { Group, Header, Title, createStyles } from '@mantine/core';
 import Image from 'next/image';
 import { useRouter } from 'next/router';

@@ -44,10 +44,9 @@ export const postsSlice = createSlice({
       state.posts = action.payload;
     },
     deleteSinglePost: (state, action: PayloadAction<Post>) => {
-      state.posts.splice(
-        state.posts.findIndex((post) => post.id === action.payload.id),
-        1
-      );
+      // findIndex returns -1 when missing, and splice(-1, 1) would drop the last post.
+      const index = state.posts.findIndex((post) => post.id === action.payload.id);
+      if (index !== -1) state.posts.splice(index, 1);
     },
     updatePostsArrayVoteValue: (state, action: PayloadAction<{ post: Post; vote: number }>) => {
       state.posts.forEach((elem) => {
@@ -75,10 +74,8 @@ export const postsSlice = createSlice({
     },
     deletePostVote: (state, action: PayloadAction<PostVote>) => {
       if (state.postVotes) {
-        state.postVotes.splice(
-          state.postVotes.findIndex((vote) => vote.id === action.payload.id),
-          1
-        );
+        const index = state.postVotes.findIndex((vote) => vote.id === action.payload.id);
+        if (index !== -1) state.postVotes.splice(index, 1);
       }
     },
     clearPostVotes: (state) => {

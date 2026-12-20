@@ -3,7 +3,7 @@ import { useWindowScroll } from '@mantine/hooks';
 import React from 'react';
 
 const ScrollToTop: React.FC = () => {
-  const [scroll, scrollTo] = useWindowScroll();
+  const [, scrollTo] = useWindowScroll();
   return (
     <Box
       sx={{
