@@ -4,7 +4,7 @@
 
 Our college needed a place to talk that isn't a 400-person WhatsApp group. So I shipped one. 🏛️
 
-NoteRep Forum: Reddit-style communities for MSRIT students. Posts, image uploads, threaded comments, upvotes, Google sign-in, dark mode, home-screen ready.
+NoteRep Forum: Reddit-style communities for MSRIT students. Posts, image uploads, comments, upvotes, Google sign-in, dark mode, home-screen ready.
 
 Next.js + Firebase, live now 👇
 noterep-forum.vercel.app
@@ -17,7 +17,7 @@ College conversations get buried in group chats. Notes vanish, good answers scro
 
 What it does:
 - **Communities** for every branch, club and course, each with its own rules, icon and banner.
-- **Posts with images**, **threaded comments** and **upvotes**, so the best answers rise to the top.
+- **Posts with images**, **comments** and **upvotes**, so the best answers rise to the top.
 - **A personal feed** from the communities you join, and the top posts for everyone else.
 - **Google or email sign-in**, dark mode, and it installs to your phone like an app.
 

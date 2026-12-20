@@ -18,7 +18,7 @@ questions and notes, and vote the best answers to the top.
 
 - **Communities.** Anyone can create one. Admins set an icon, a background image and the rules.
 - **Text and media posts** with image uploads to Firebase Storage, plus shareable post links.
-- **Threaded comments** and **up/down votes** that update the UI optimistically.
+- **Comment threads** on every post and **up/down votes** that update the UI optimistically.
 - **Personal home feed.** Signed-in users see posts from communities they joined; visitors get
   the top-voted posts across the whole forum.
 - **Email/password and Google sign-in**, dark/light mode, and a layout that works on phone,
