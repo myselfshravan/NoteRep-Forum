@@ -1,5 +1,4 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
-/*eslint linebreak-style: ["error", "windows"]*/
 import { Box, Container } from '@mantine/core';
 import { useMediaQuery } from '@mantine/hooks';
 import { collection, getDocs, limit, orderBy, query, where } from 'firebase/firestore';

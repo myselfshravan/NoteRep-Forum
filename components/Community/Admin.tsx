@@ -111,7 +111,11 @@ const Admin: React.FC<AdminProps> = ({ currentCommunity }) => {
         </>
         <>
           <Group position="left" mt="0.8rem">
-            <FileButton resetRef={bgRef} onChange={setBgFile} accept="image/png,image/jpeg,image/webp">
+            <FileButton
+              resetRef={bgRef}
+              onChange={setBgFile}
+              accept="image/png,image/jpeg,image/webp"
+            >
               {(props) => <Button {...props}>Choose Background</Button>}
             </FileButton>
             <Button disabled={!bgFile} color="red" onClick={clearBgFile}>
